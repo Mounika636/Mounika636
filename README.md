@@ -1,48 +1,44 @@
-# Hi, I'm Mounika! 👋
+# Hi, I'm Mounika 👋
 
-### Aspiring AI/ML Engineer | Data Scientist | Generative AI Enthusiast
+### Curious Engineer | Experimenter | Builder
 
-I'm passionate about building intelligent applications, solving real-world problems using data, and developing machine learning solutions.
+I'm a Computer Science master's graduate from Kennesaw State University, USA, exploring the intersection of artificial intelligence, computing infrastructure, software and hardware.
 
-My interests include **Machine Learning, Deep Learning, Generative AI, Retrieval-Augmented Generation (RAG), Data Science, and MLOps**.
+I enjoy understanding how things work, experimenting with ideas and turning them into functional prototypes.
 
-### Technical Skills
+## What I've Built & Explored
 
-**Programming & Data:** Python, SQL, Pandas, NumPy
+- **Self-hosted LLM Infrastructure** — Deployed a quantized 27B language model on an NVIDIA H100 GPU, exploring inference, latency and concurrency.
+- **Ops Assistant Agent** — Built AI agent workflows using LangGraph, MCP and FastAPI.
+- **AI Document Assistant** — Developed a locally hosted RAG application.
+- **Embedded Systems** — Exploring ESP32 microcontrollers and compact hardware prototypes.
+- **3D Printing** — Experimenting with physical product design and development.
 
-**Machine Learning:** Scikit-learn, Predictive Modeling, Data Preprocessing, Model Evaluation
+## Technical Interests
 
-**Generative AI:** LLMs, RAG, Ollama, Qwen, Sentence Transformers, Vector Databases
+- Artificial Intelligence & LLMs
+- GPU Computing & Inference Optimization
+- Python & Backend Engineering
+- Linux & Cloud Infrastructure
+- Embedded Systems & Hardware
+- Resource-Efficient Computing
 
-**Backend & Deployment:** FastAPI, Docker, REST APIs, GitHub Actions
+## What I'm Curious About
 
-**Tools:** Git, GitHub, Jupyter Notebook, VS Code, Cursor
+How can we make advanced technology more affordable, accessible and useful?
 
-### Featured Project — AI Document Assistant
+I'm particularly interested in exploring this question through practical engineering experiments and building meaningful technology in India.
 
-Built an end-to-end document question-answering application using Retrieval-Augmented Generation (RAG).
+## Certifications
 
-**Key features:**
-- PDF document upload and page-aware text chunking
-- Semantic search with Sentence Transformers and ChromaDB
-- AI-generated answers using locally hosted Qwen 2.5
-- Interactive Streamlit chatbot with PDF page citations
-- Docker Compose deployment
-- Automated testing with GitHub Actions
-- Reproducible evaluation with 25 passing tests and 3/3 answer checks on a small synthetic dataset
+- AWS Certified DevOps Engineer – Professional
+- Certified Kubernetes Application Developer (CKAD)
 
-**Technologies:** Python, FastAPI, Streamlit, ChromaDB, Ollama, Docker, GitHub Actions
+## Connect With Me
 
-[View AI Document Assistant Project](https://github.com/Mounika636/ai-document-assistant)
+- [Portfolio](https://mounika-portfolio-theta.vercel.app)
+- [LinkedIn](https://www.linkedin.com/in/chmounikacherukuru/)
 
-### Currently Exploring
+---
 
-- Advanced Machine Learning and Deep Learning
-- LLM Applications and AI Agents
-- MLOps and Cloud Deployment
-- Production ML Pipelines
-
-### Connect With Me
-
-- GitHub: [Mounika636](https://github.com/Mounika636)
-- LinkedIn:(https://www.linkedin.com/in/mounika-ch-643679444/?isSelfProfile=true)
+**Learn. Experiment. Build. Repeat.**
